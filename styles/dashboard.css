@@ -1,0 +1,90 @@
+:root {
+    --sidebar-color: #2c3e50; /* Matches the dark theme from your files [cite: 6] */
+    --accent-blue: #3498db;
+    --bg-light: #f8f9fa;
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    background-color: var(--bg-light);
+    color: var(--text-color);
+}
+
+/* Sidebar Styling [cite: 6, 8] */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: var(--sidebar-color);
+    position: fixed;
+    color: white;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #3e4f5f;
+    padding-bottom: 15px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #bdc3c7;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background: var(--accent-blue);
+    color: white;
+}
+
+/* Main Content Area [cite: 6] */
+.main-content {
+    margin-left: 250px;
+    padding: 40px;
+    width: 100%;
+}
+
+h1 {
+    font-weight: 300;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Table Design [cite: 6] */
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f1f3f5;
+    text-align: left;
+    padding: 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #7f8c8d;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
